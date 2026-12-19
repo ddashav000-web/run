@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<style>
+  @font-face {
+    font-family: 'CYGRE';
+    src: url('CYGRE.ttf') format('truetype');
+    font-weight: 700;
+    font-style: normal;
+  }
+
+  body { margin: 0; background: #ffffff; overflow: hidden; }
+  .marquee {
+    width: 100%;
+    overflow: hidden;
+    white-space: nowrap;
+    padding: 18px 0;
+    border-top: 2px solid #6e8b84;
+    border-bottom: 2px solid #6e8b84;
+  }
+  .marquee-track {
+    display: inline-block;
+    white-space: nowrap;
+    animation: scroll 24s linear infinite;
+  }
+  .marquee-track span {
+    display: inline-block;
+    padding-right: 150px;
+    font-family: 'CYGRE', Arial, sans-serif;
+    font-size: 40px;
+    font-weight: 700;
+    color: #333333;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+  }
+  @keyframes scroll {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+  }
+</style>
+</head>
+<body>
+  <div class="marquee">
+    <div class="marquee-track">
+      <span>БРЕНД-ДИЗАЙН</span>
+      <span>БАННЕРЫ</span>
+      <span>ВЫВЕСКИ</span>
+      <span>РЕКЛАМА</span>
+      <span>БРЕНД-ДИЗАЙН</span>
+      <span>БАННЕРЫ</span>
+      <span>ВЫВЕСКИ</span>
+      <span>РЕКЛАМА</span>
+      <span>БРЕНД-ДИЗАЙН</span>
+      <span>БАННЕРЫ</span>
+      <span>ВЫВЕСКИ</span>
+      <span>РЕКЛАМА</span>
+      <span>БРЕНД-ДИЗАЙН</span>
+      <span>БАННЕРЫ</span>
+      <span>ВЫВЕСКИ</span>
+      <span>РЕКЛАМА</span>
+    </div>
+  </div>
+</body>
+</html>
